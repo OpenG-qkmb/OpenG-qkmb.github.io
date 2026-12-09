@@ -36,7 +36,8 @@ future: true
 #      header-style: image   # 强制使用图片
 #      header-style: text    # 兼容旧模板写法，等同 color
 #
-# 页面（layout: page）默认仍使用 site.header-img；写了 header-img 则用页面的图片。
+# 页面（layout: page）未写 header-img 时同样使用自动配色；
+# 写了 header-img 则使用页面的图片。
 # ==========================================================================
 chrome-tab-theme-color: "#A4462A"
 
@@ -48,8 +49,7 @@ chrome-tab-theme-color: "#A4462A"
 highlighter: rouge
 permalink: pretty
 paginate: 15
-exclude: ["less","node_modules","Gruntfile.js","package.json","README.md","README.zh.md","_deleted"]
-anchorjs: true                       # kept for compatibility; the new theme auto-links headings
+exclude: ["node_modules","README.md","README.zh.md","_deleted"]
 
 
 # ==========================================================================
@@ -69,21 +69,6 @@ kramdown:
 # 会自动加载 MathJax 3 并按 TeX 渲染；不需要在每篇文章里写开关。
 # 如某篇文章需要关闭，可在 front matter 写 `mathjax: false`。
 # 也可在站点级设置 `mathjax: true` 强制所有文章加载。
-
-
-# ==========================================================================
-# 侧栏（旧模板配置，新模板为单栏阅读布局，保留键位以兼容旧配置）
-# ==========================================================================
-sidebar: false
-sidebar-about-description: "伞焕羌登怨"
-sidebar-avatar: /img/qkmb.jpg        # use absolute URL, seeing it's used in both `/` and `/about/`
-
-
-# ==========================================================================
-# Featured Tags（保留供旧 include 使用）
-# ==========================================================================
-featured-tags: true
-featured-condition-size: 1
 
 
 # ==========================================================================
